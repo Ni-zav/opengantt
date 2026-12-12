@@ -41,3 +41,13 @@ An `.opengantt` file is formatted UTF-8 JSON with `format: "opengantt"` and `ver
 ## Deployment
 
 Run the static build directly or use `docker compose up --build -d`. For future self-hosted collaboration notes, see [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
+
+
+## Try a small scheduling walkthrough
+
+1. Start locally and create a project without an account.
+2. Add tasks with a finish-to-start dependency and a milestone. Change a predecessor date and inspect the resulting schedule.
+3. Export versioned project JSON and import it into a fresh local project. Compare dates, hierarchy and dependencies.
+4. Try a CSV or XLSX round trip with non-sensitive example data and inspect conversion warnings.
+
+Use these steps to reproduce a demo on the current revision. The images in `screenshot/` are historical, not verified current UI captures. Hosted accounts and collaboration remain paused as noted above. Verify build, tests and round-trip behavior before publishing new screenshots or release claims.
